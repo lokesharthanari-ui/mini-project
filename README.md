@@ -1,3 +1,8 @@
+# Projectile Motion Range Predictor
+Created by: Lokesh A
+Institution: Periyar University, Salem
+Year: 2025
+
 # AI-Based Real-Time Projectile Motion Range Predictor
 
 An interactive Machine Learning web application designed to predict projectile motion range in real time. Compare classical Physics formulas dynamically to Scikit-Learn Machine Learning inferences, visualize real-time trajectories, and automatically determine the optimal launch angle.
